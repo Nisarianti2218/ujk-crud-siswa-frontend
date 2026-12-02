@@ -193,9 +193,8 @@ function App() {
                   name="kode_siswa"
                   value={form.kode_siswa}
                   onChange={handleChange}
-                  disabled={editId !== null}
                   required
-                  className="w-full border rounded-lg p-3 disabled:bg-gray-100"
+                    className="w-full border rounded-lg p-3"
                   placeholder="Masukkan kode siswa"
                 />
               </div>
